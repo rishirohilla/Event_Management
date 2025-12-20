@@ -23,7 +23,7 @@ const testimonials = [
   {
     quote: "They don't just plan events; they create magic. Our anniversary celebration was the talk of the season.",
     author: "Yash & Khushi",
-    role: "Anniversary Gala, Monaco 2024",
+    role: "Anniversary, 2024",
     image: "/destination-wedding-beach-sunset.jpg",
   },
 ]
